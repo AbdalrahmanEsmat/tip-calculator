@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Young+Serif&display=swap"
+      rel="stylesheet"
+    />
+    <link href="style.css" rel="stylesheet" />
+    <script src="main.js" defer></script>
+    <title>Frontend Mentor | Tip calculator app</title>
+  </head>
+  <body>
+    <div class="container">
+      <img src="images/logo.svg" alt="logo" />
+      <main>
+        <section class="controls">
+          <div class="bill-wrapper">
+            <label for="bill">
+              <span>Bill</span>
+              <span class="error-message">Can't be zero</span>
+            </label>
+            <div class="input-wrapper">
+              <input id="bill" type="number" placeholder="0" min="0" />
+              <img src="images/icon-dollar.svg" alt="dollar icon" />
+            </div>
+          </div>
+          <div class="percentage-wrapper">
+            <h1>Select Tip %</h1>
+            <div>
+              <button class="percentage" value="5">5%</button>
+              <button class="percentage" value="10">10%</button>
+              <button class="percentage" value="15">15%</button>
+              <button class="percentage" value="25">25%</button>
+              <button class="percentage" value="50">50%</button>
+              <input
+                class="custom-percentage"
+                type="number"
+                placeholder="Custom"
+                min="0"
+              />
+            </div>
+          </div>
+          <div class="num-of-people-wrapper">
+            <label for="num-of-people">
+              <span>Number of People</span>
+              <span>Can't be zero</span>
+            </label>
+            <div class="input-wrapper">
+              <input id="num-of-people" type="number" placeholder="0" min="0" />
+              <img src="images/icon-person.svg" alt="person icon" />
+            </div>
+          </div>
+        </section>
+        <section class="result">
+          <div>
+            <div id="tip-amount" class="amounts">
+              <p>
+                Tip Amount <br />
+                <span>/ Person</span>
+              </p>
+              <p id="tip-amount-person">$0.00</p>
+            </div>
+            <div id="total" class="amounts">
+              <p>
+                Total <br />
+                <span>/ Person</span>
+              </p>
+              <p id="total-amount-person">$0.00</p>
+            </div>
+          </div>
+          <button class="reset-btn" id="reset-btn">Reset</button>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
